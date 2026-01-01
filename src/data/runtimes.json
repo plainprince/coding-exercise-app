@@ -1,0 +1,47 @@
+{
+  "runtimes": [
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "runtime": "quickjs",
+      "enabled": true
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "runtime": "python",
+      "enabled": true
+    },
+    {
+      "id": "python3",
+      "name": "Python 3",
+      "runtime": "python",
+      "enabled": true
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "runtime": "quickjs",
+      "enabled": true
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "runtime": "ruby",
+      "enabled": true
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "runtime": "clang",
+      "enabled": true
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "runtime": "clangpp",
+      "enabled": true
+    }
+  ]
+}
+

@@ -1,0 +1,517 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  background: #1e1e1e;
+  color: #d4d4d4;
+}
+
+/* App Container */
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #1e1e1e;
+}
+
+/* Header */
+.header {
+  height: 40px;
+  background: #252526;
+  border-bottom: 1px solid #3e3e42;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.header-title {
+  font-weight: 600;
+  color: #cccccc;
+  font-size: 14px;
+}
+
+/* Layout Containers */
+.container-layout {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  padding: 4px;
+  gap: 4px;
+}
+
+.resizable-container {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.resizable-container.vertical {
+  flex-direction: column;
+}
+
+.resizable-container.horizontal {
+  flex-direction: row;
+}
+
+.resizable-panel {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* Resizers */
+.resizer {
+  background: #3e3e42;
+  cursor: ns-resize;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.resizer.vertical {
+  height: 4px;
+  cursor: ns-resize;
+}
+
+.resizer.horizontal {
+  width: 4px;
+  cursor: ew-resize;
+}
+
+.resizer:hover,
+.resizer:active {
+  background: #007acc;
+}
+
+/* Tab Container */
+.tab-container {
+  background: #252526;
+  border: 1px solid #3e3e42;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+  width: 100%;
+  min-height: 0;
+  min-width: 0;
+}
+
+.tab-container.empty .empty-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #858585;
+  font-size: 14px;
+}
+
+.empty-message {
+  padding: 20px;
+  border: 2px dashed #3e3e42;
+  border-radius: 4px;
+}
+
+/* Tab Bar */
+.tab-bar {
+  display: flex;
+  align-items: stretch;
+  background: #2d2d30;
+  border-bottom: 1px solid #3e3e42;
+  height: 35px;
+  flex-shrink: 0;
+  overflow: hidden;
+  min-height: 35px;
+}
+
+.tab-list {
+  display: flex;
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #3e3e42 #2d2d30;
+  min-width: 0;
+}
+
+.tab-list::-webkit-scrollbar {
+  height: 6px;
+}
+
+.tab-list::-webkit-scrollbar-track {
+  background: #2d2d30;
+}
+
+.tab-list::-webkit-scrollbar-thumb {
+  background: #3e3e42;
+  border-radius: 3px;
+}
+
+/* Tabs */
+.tab {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  background: #2d2d30;
+  border-right: 1px solid #3e3e42;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  height: 100%;
+  transition: all 0.15s;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.tab:hover {
+  background: #37373d;
+}
+
+.tab.active {
+  background: #1e1e1e;
+  border-bottom: 2px solid #007acc;
+}
+
+.tab.active .tab-title {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.tab-title {
+  font-size: 13px;
+  color: #cccccc;
+  transition: color 0.15s;
+}
+
+/* Run Button */
+.run-button {
+  background: #0e639c;
+  border: none;
+  color: white;
+  padding: 6px 16px;
+  margin: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.run-button:hover {
+  background: #1177bb;
+}
+
+.run-button:active {
+  background: #0a4d75;
+}
+
+/* Tab Content */
+.tab-content {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* Code Editor */
+.code-editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #1e1e1e;
+  min-height: 0;
+  min-width: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.editor-header {
+  padding: 8px 12px;
+  background: #252526;
+  border-bottom: 1px solid #3e3e42;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.language-select {
+  background: #3c3c3c;
+  border: 1px solid #3e3e42;
+  color: #cccccc;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.language-select:hover {
+  background: #454545;
+}
+
+.monaco-wrapper {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+  min-height: 0;
+  min-width: 0;
+  height: 100%;
+  width: 100%;
+  -webkit-overflow-scrolling: touch;
+  touch-action: auto;
+}
+
+/* Result Viewer */
+.result-viewer {
+  flex: 1;
+  overflow: auto;
+  background: #1e1e1e;
+  padding: 12px;
+  min-height: 0;
+  min-width: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.result-viewer.error {
+  background: #2a1f1f;
+}
+
+.result-content {
+  margin: 0;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #d4d4d4;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.result-viewer.error .result-content {
+  color: #f48771;
+}
+
+/* Problem Description */
+.problem-description {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #1e1e1e;
+  min-height: 0;
+  min-width: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.problem-content {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+  color: #d4d4d4;
+  line-height: 1.6;
+  outline: none;
+}
+
+.problem-content:focus {
+  outline: 1px solid #007acc;
+  outline-offset: -1px;
+}
+
+.problem-content h1,
+.problem-content h2,
+.problem-content h3 {
+  color: #cccccc;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.problem-content h1 {
+  font-size: 24px;
+}
+
+.problem-content h2 {
+  font-size: 20px;
+}
+
+.problem-content h3 {
+  font-size: 16px;
+}
+
+.problem-content p {
+  margin-bottom: 12px;
+}
+
+.problem-content code {
+  background: #252526;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 12px;
+}
+
+.problem-content pre {
+  background: #252526;
+  padding: 12px;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin-bottom: 12px;
+}
+
+.problem-content pre code {
+  background: none;
+  padding: 0;
+}
+
+.problem-content ul,
+.problem-content ol {
+  margin-left: 24px;
+  margin-bottom: 12px;
+}
+
+.problem-content li {
+  margin-bottom: 6px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  body {
+    overflow: auto;
+  }
+  
+  .app {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .container-layout {
+    flex-direction: column;
+    height: auto;
+    min-height: calc(100vh - 50px);
+  }
+  
+  .resizable-container.horizontal,
+  .resizable-container.vertical,
+  .resizable-container.mobile-vertical {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+  
+  .resizable-panel,
+  .mobile-panel {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    flex: none;
+  }
+  
+  .resizer {
+    display: none;
+  }
+  
+  .tab-container {
+    height: auto;
+    min-height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+  
+  .tab-content {
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+  }
+  
+  .tab {
+    padding: 0 15px;
+  }
+  
+  .header {
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  .monaco-wrapper {
+    height: 400px;
+    overflow: visible;
+  }
+  
+  .monaco-container {
+    height: 100%;
+    min-height: 400px;
+  }
+  
+  .problem-description {
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+  
+  .problem-content {
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    padding-bottom: 20px;
+    font-size: 13px;
+  }
+  
+  .result-viewer {
+    height: auto;
+    min-height: 200px;
+    overflow: visible;
+  }
+  
+  #tab-container-box1 {
+    order: 1;
+    margin-bottom: 20px;
+  }
+  
+  #tab-container-box2 {
+    order: 2;
+    margin-bottom: 20px;
+  }
+  
+  #tab-container-box3 {
+    order: 3;
+    margin-bottom: 20px;
+  }
+  
+  .tab-title {
+    font-size: 12px;
+  }
+  
+  .run-button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .resizable-panel {
+    min-width: 200px;
+  }
+  
+  .tab {
+    padding: 0 15px;
+  }
+}

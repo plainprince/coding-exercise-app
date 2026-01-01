@@ -1,0 +1,265 @@
+[
+  {
+    "id": "1",
+    "title": "Palindrome Number",
+    "slug": "palindrome-number",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Palindrome Number\n\nGiven an integer `x`, return `true` *if `x` is a palindrome, and `false` otherwise*.\n\n## Example 1:\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n## Example 2:\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n## Example 3:\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number} x\n * @return {boolean}\n */\nvar solution = function(x) {\n    \n};",
+      "typescript": "/**\n * @param {number} x\n * @return {boolean}\n */\nvar solution = function(x: number): boolean {\n    \n};",
+      "python": "def solution(x):\n    ",
+      "python3": "def solution(x):\n    ",
+      "ruby": "def solution(x)\n    \nend",
+      "c": "bool solution(int x) {\n    \n}",
+      "cpp": "bool solution(int x) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution(121)).toBe(true);",
+      "expect(solution(-121)).toBe(false);",
+      "expect(solution(10)).toBe(false);"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Two Sum",
+    "slug": "two-sum",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Two Sum\n\nGiven an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\nYou may assume that each input would have **exactly one solution**, and you may not use the same element twice.\n\nYou can return the answer in any order.\n\n## Example 1:\n\n```\nInput: nums = [2,7,11,15], target = 9\nOutput: [0,1]\nExplanation: Because nums[0] + nums[1] == 9, we return [0, 1].\n```\n\n## Example 2:\n\n```\nInput: nums = [3,2,4], target = 6\nOutput: [1,2]\n```\n\n## Example 3:\n\n```\nInput: nums = [3,3], target = 6\nOutput: [0,1]\n```\n\n## Constraints:\n\n- `2 <= nums.length <= 10^4`\n- `-10^9 <= nums[i] <= 10^9`\n- `-10^9 <= target <= 10^9`\n- Only one valid answer exists.\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar solution = function(nums, target) {\n    \n};",
+      "typescript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar solution = function(nums: number[], target: number): number[] {\n    \n};",
+      "python": "def solution(nums, target):\n    ",
+      "python3": "def solution(nums, target):\n    ",
+      "ruby": "def solution(nums, target)\n    \nend",
+      "c": "#include <stdlib.h>\n\n// Return an array of size 2\nint* solution(int* nums, int numsSize, int target, int* returnSize) {\n    *returnSize = 2;\n    \n}",
+      "cpp": "#include <vector>\nusing namespace std;\n\nvector<int> solution(vector<int>& nums, int target) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution([2,7,11,15], 9)).toEqual([0,1]);",
+      "expect(solution([3,2,4], 6)).toEqual([1,2]);",
+      "expect(solution([3,3], 6)).toEqual([0,1]);"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Add Two Numbers",
+    "slug": "add-two-numbers",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Add Two Numbers\n\nGiven two integers `a` and `b`, return *the sum of the two integers*.\n\n## Example 1:\n\n```\nInput: a = 1, b = 2\nOutput: 3\n```\n\n## Example 2:\n\n```\nInput: a = -2, b = 3\nOutput: 1\n```\n\n## Example 3:\n\n```\nInput: a = 100, b = -50\nOutput: 50\n```\n\n## Constraints:\n\n- `-1000 <= a, b <= 1000`\n\n## Note:\n\nThis is a warm-up problem to get familiar with the platform. Simply return `a + b`.\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number} a\n * @param {number} b\n * @return {number}\n */\nvar solution = function(a, b) {\n    \n};",
+      "typescript": "/**\n * @param {number} a\n * @param {number} b\n * @return {number}\n */\nvar solution = function(a: number, b: number): number {\n    \n};",
+      "python": "def solution(a, b):\n    ",
+      "python3": "def solution(a, b):\n    ",
+      "ruby": "def solution(a, b)\n    \nend",
+      "c": "int solution(int a, int b) {\n    \n}",
+      "cpp": "int solution(int a, int b) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution(1, 2)).toBe(3);",
+      "expect(solution(-2, 3)).toBe(1);",
+      "expect(solution(100, -50)).toBe(50);",
+      "expect(solution(0, 0)).toBe(0);",
+      "expect(solution(-100, -200)).toBe(-300);"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Reverse String",
+    "slug": "reverse-string",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Reverse String\n\nWrite a function that reverses a string. The input string is given as an array of characters `s`.\n\nYou must do this by modifying the input array in-place with O(1) extra memory.\n\n## Example 1:\n\n```\nInput: s = [\"h\",\"e\",\"l\",\"l\",\"o\"]\nOutput: [\"o\",\"l\",\"l\",\"e\",\"h\"]\n```\n\n## Example 2:\n\n```\nInput: s = [\"H\",\"a\",\"n\",\"n\",\"a\",\"h\"]\nOutput: [\"h\",\"a\",\"n\",\"n\",\"a\",\"H\"]\n```\n\n## Constraints:\n\n- `1 <= s.length <= 10^5`\n- `s[i]` is a printable ascii character.\n\n## Note:\n\nThe function modifies the array in-place and returns it for testing purposes.\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {character[]} s\n * @return {character[]} - Return the modified array\n */\nvar solution = function(s) {\n    // Modify s in-place and return it\n    \n};",
+      "typescript": "/**\n * @param {character[]} s\n * @return {character[]} - Return the modified array\n */\nvar solution = function(s: string[]): string[] {\n    // Modify s in-place and return it\n    \n};",
+      "python": "def solution(s):\n    # Modify s in-place and return it\n    ",
+      "python3": "def solution(s):\n    # Modify s in-place and return it\n    ",
+      "ruby": "def solution(s)\n    # Modify s in-place and return it\n    \nend",
+      "c": "char* solution(char* s, int sSize) {\n    // Modify s in-place and return it\n    \n}",
+      "cpp": "#include <vector>\nusing namespace std;\n\nvector<char> solution(vector<char>& s) {\n    // Modify s in-place and return it\n    \n}"
+    },
+    "testCases": [
+      "expect(solution([\"h\",\"e\",\"l\",\"l\",\"o\"])).toEqual([\"o\",\"l\",\"l\",\"e\",\"h\"]);",
+      "expect(solution([\"H\",\"a\",\"n\",\"n\",\"a\",\"h\"])).toEqual([\"h\",\"a\",\"n\",\"n\",\"a\",\"H\"]);",
+      "expect(solution([\"A\"])).toEqual([\"A\"]);"
+    ]
+  },
+  {
+    "id": "5",
+    "title": "FizzBuzz",
+    "slug": "fizzbuzz",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# FizzBuzz\n\nGiven an integer `n`, return *a string array `answer` (1-indexed) where*:\n\n- `answer[i] == \"FizzBuzz\"` if `i` is divisible by `3` and `5`.\n- `answer[i] == \"Fizz\"` if `i` is divisible by `3`.\n- `answer[i] == \"Buzz\"` if `i` is divisible by `5`.\n- `answer[i] == i` (as a string) if none of the above conditions are true.\n\n## Example 1:\n\n```\nInput: n = 3\nOutput: [\"1\",\"2\",\"Fizz\"]\n```\n\n## Example 2:\n\n```\nInput: n = 5\nOutput: [\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\"]\n```\n\n## Example 3:\n\n```\nInput: n = 15\nOutput: [\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\",\"Fizz\",\"7\",\"8\",\"Fizz\",\"Buzz\",\"11\",\"Fizz\",\"13\",\"14\",\"FizzBuzz\"]\n```\n\n## Constraints:\n\n- `1 <= n <= 10^4`\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number} n\n * @return {string[]}\n */\nvar solution = function(n) {\n    \n};",
+      "typescript": "/**\n * @param {number} n\n * @return {string[]}\n */\nvar solution = function(n: number): string[] {\n    \n};",
+      "python": "def solution(n):\n    ",
+      "python3": "def solution(n):\n    ",
+      "ruby": "def solution(n)\n    \nend",
+      "c": "#include <stdlib.h>\n#include <string.h>\n\n// Return an array of strings\nchar** solution(int n, int* returnSize) {\n    *returnSize = n;\n    \n}",
+      "cpp": "#include <vector>\n#include <string>\nusing namespace std;\n\nvector<string> solution(int n) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution(3)).toEqual([\"1\",\"2\",\"Fizz\"]);",
+      "expect(solution(5)).toEqual([\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\"]);",
+      "expect(solution(15)).toEqual([\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\",\"Fizz\",\"7\",\"8\",\"Fizz\",\"Buzz\",\"11\",\"Fizz\",\"13\",\"14\",\"FizzBuzz\"]);"
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Valid Parentheses",
+    "slug": "valid-parentheses",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Valid Parentheses\n\nGiven a string `s` containing just the characters `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`, determine if the input string is valid.\n\nAn input string is valid if:\n\n1. Open brackets must be closed by the same type of brackets.\n2. Open brackets must be closed in the correct order.\n3. Every close bracket has a corresponding open bracket of the same type.\n\n## Example 1:\n\n```\nInput: s = \"()\"\nOutput: true\n```\n\n## Example 2:\n\n```\nInput: s = \"()[]{}\"\nOutput: true\n```\n\n## Example 3:\n\n```\nInput: s = \"(]\"\nOutput: false\n```\n\n## Example 4:\n\n```\nInput: s = \"([)]\"\nOutput: false\n```\n\n## Example 5:\n\n```\nInput: s = \"{[]}\"\nOutput: true\n```\n\n## Constraints:\n\n- `1 <= s.length <= 10^4`\n- `s` consists of parentheses only `'()[]{}'`.\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {string} s\n * @return {boolean}\n */\nvar solution = function(s) {\n    \n};",
+      "typescript": "/**\n * @param {string} s\n * @return {boolean}\n */\nvar solution = function(s: string): boolean {\n    \n};",
+      "python": "def solution(s):\n    ",
+      "python3": "def solution(s):\n    ",
+      "ruby": "def solution(s)\n    \nend",
+      "c": "#include <stdbool.h>\n\nbool solution(char* s) {\n    \n}",
+      "cpp": "#include <string>\nusing namespace std;\n\nbool solution(string s) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution(\"()\")).toBe(true);",
+      "expect(solution(\"()[]{}\")).toBe(true);",
+      "expect(solution(\"(]\")).toBe(false);",
+      "expect(solution(\"([)]\")).toBe(false);",
+      "expect(solution(\"{[]}\")).toBe(true);"
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Maximum Subarray",
+    "slug": "maximum-subarray",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Maximum Subarray\n\nGiven an integer array `nums`, find the subarray with the largest sum, and return *its sum*.\n\n## Example 1:\n\n```\nInput: nums = [-2,1,-3,4,-1,2,1,-5,4]\nOutput: 6\nExplanation: The subarray [4,-1,2,1] has the largest sum 6.\n```\n\n## Example 2:\n\n```\nInput: nums = [1]\nOutput: 1\nExplanation: The subarray [1] has the largest sum 1.\n```\n\n## Example 3:\n\n```\nInput: nums = [5,4,-1,7,8]\nOutput: 23\nExplanation: The subarray [5,4,-1,7,8] has the largest sum 23.\n```\n\n## Constraints:\n\n- `1 <= nums.length <= 10^5`\n- `-10^4 <= nums[i] <= 10^4`\n\n## Follow up:\n\nIf you have figured out the O(n) solution, try coding another solution using the divide and conquer approach, which is more subtle.\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar solution = function(nums) {\n    \n};",
+      "typescript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar solution = function(nums: number[]): number {\n    \n};",
+      "python": "def solution(nums):\n    ",
+      "python3": "def solution(nums):\n    ",
+      "ruby": "def solution(nums)\n    \nend",
+      "c": "int solution(int* nums, int numsSize) {\n    \n}",
+      "cpp": "#include <vector>\nusing namespace std;\n\nint solution(vector<int>& nums) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution([-2,1,-3,4,-1,2,1,-5,4])).toBe(6);",
+      "expect(solution([1])).toBe(1);",
+      "expect(solution([5,4,-1,7,8])).toBe(23);",
+      "expect(solution([-1])).toBe(-1);"
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Fibonacci Number",
+    "slug": "fibonacci-number",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Fibonacci Number\n\nThe **Fibonacci numbers**, commonly denoted `F(n)` form a sequence, called the **Fibonacci sequence**, such that each number is the sum of the two preceding ones, starting from `0` and `1`. That is,\n\n```\nF(0) = 0, F(1) = 1\nF(n) = F(n - 1) + F(n - 2), for n > 1.\n```\n\nGiven `n`, calculate `F(n)`.\n\n## Example 1:\n\n```\nInput: n = 2\nOutput: 1\nExplanation: F(2) = F(1) + F(0) = 1 + 0 = 1.\n```\n\n## Example 2:\n\n```\nInput: n = 3\nOutput: 2\nExplanation: F(3) = F(2) + F(1) = 1 + 1 = 2.\n```\n\n## Example 3:\n\n```\nInput: n = 4\nOutput: 3\nExplanation: F(4) = F(3) + F(2) = 2 + 1 = 3.\n```\n\n## Constraints:\n\n- `0 <= n <= 30`\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number} n\n * @return {number}\n */\nvar solution = function(n) {\n    \n};",
+      "typescript": "/**\n * @param {number} n\n * @return {number}\n */\nvar solution = function(n: number): number {\n    \n};",
+      "python": "def solution(n):\n    ",
+      "python3": "def solution(n):\n    ",
+      "ruby": "def solution(n)\n    \nend",
+      "c": "int solution(int n) {\n    \n}",
+      "cpp": "int solution(int n) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution(2)).toBe(1);",
+      "expect(solution(3)).toBe(2);",
+      "expect(solution(4)).toBe(3);",
+      "expect(solution(0)).toBe(0);",
+      "expect(solution(1)).toBe(1);"
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Binary Search",
+    "slug": "binary-search",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Binary Search\n\nGiven an array of integers `nums` which is sorted in ascending order, and an integer `target`, write a function to search `target` in `nums`. If `target` exists, then return its index. Otherwise, return `-1`.\n\nYou must write an algorithm with `O(log n)` runtime complexity.\n\n## Example 1:\n\n```\nInput: nums = [-1,0,3,5,9,12], target = 9\nOutput: 4\nExplanation: 9 exists in nums and its index is 4\n```\n\n## Example 2:\n\n```\nInput: nums = [-1,0,3,5,9,12], target = 2\nOutput: -1\nExplanation: 2 does not exist in nums so return -1\n```\n\n## Constraints:\n\n- `1 <= nums.length <= 10^4`\n- `-10^4 < nums[i], target < 10^4`\n- All the integers in `nums` are **unique**.\n- `nums` is sorted in ascending order.\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar solution = function(nums, target) {\n    \n};",
+      "typescript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar solution = function(nums: number[], target: number): number {\n    \n};",
+      "python": "def solution(nums, target):\n    ",
+      "python3": "def solution(nums, target):\n    ",
+      "ruby": "def solution(nums, target)\n    \nend",
+      "c": "int solution(int* nums, int numsSize, int target) {\n    \n}",
+      "cpp": "#include <vector>\nusing namespace std;\n\nint solution(vector<int>& nums, int target) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution([-1,0,3,5,9,12], 9)).toBe(4);",
+      "expect(solution([-1,0,3,5,9,12], 2)).toBe(-1);",
+      "expect(solution([5], 5)).toBe(0);",
+      "expect(solution([2,5], 5)).toBe(1);"
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Merge Two Sorted Arrays",
+    "slug": "merge-sorted-arrays",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Merge Two Sorted Arrays\n\nGiven two sorted integer arrays `nums1` and `nums2`, merge them into a single array sorted in non-decreasing order.\n\nThe final sorted array should be returned by the function.\n\n## Example 1:\n\n```\nInput: nums1 = [1,2,3], nums2 = [2,5,6]\nOutput: [1,2,2,3,5,6]\nExplanation: The arrays we are merging are [1,2,3] and [2,5,6].\nThe result of the merge is [1,2,2,3,5,6].\n```\n\n## Example 2:\n\n```\nInput: nums1 = [1], nums2 = []\nOutput: [1]\nExplanation: The arrays we are merging are [1] and [].\nThe result of the merge is [1].\n```\n\n## Example 3:\n\n```\nInput: nums1 = [], nums2 = [1]\nOutput: [1]\nExplanation: The arrays we are merging are [] and [1].\nThe result of the merge is [1].\n```\n\n## Constraints:\n\n- `0 <= nums1.length, nums2.length <= 100`\n- `-10^4 <= nums1[i], nums2[i] <= 10^4`\n- `nums1` and `nums2` are sorted in non-decreasing order.\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number[]}\n */\nvar solution = function(nums1, nums2) {\n    \n};",
+      "typescript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number[]}\n */\nvar solution = function(nums1: number[], nums2: number[]): number[] {\n    \n};",
+      "python": "def solution(nums1, nums2):\n    ",
+      "python3": "def solution(nums1, nums2):\n    ",
+      "ruby": "def solution(nums1, nums2)\n    \nend",
+      "c": "#include <stdlib.h>\n\n// Return a merged array\nint* solution(int* nums1, int nums1Size, int* nums2, int nums2Size, int* returnSize) {\n    *returnSize = nums1Size + nums2Size;\n    \n}",
+      "cpp": "#include <vector>\nusing namespace std;\n\nvector<int> solution(vector<int>& nums1, vector<int>& nums2) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution([1,2,3], [2,5,6])).toEqual([1,2,2,3,5,6]);",
+      "expect(solution([1], [])).toEqual([1]);",
+      "expect(solution([], [1])).toEqual([1]);",
+      "expect(solution([], [])).toEqual([]);"
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Find First and Last Position",
+    "slug": "find-first-last-position",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Find First and Last Position of Element in Sorted Array\n\nGiven an array of integers `nums` sorted in non-decreasing order, find the starting and ending position of a given `target` value.\n\nIf `target` is not found in the array, return `[-1, -1]`.\n\nYou must write an algorithm with `O(log n)` runtime complexity.\n\n## Example 1:\n\n```\nInput: nums = [5,7,7,8,8,10], target = 8\nOutput: [3,4]\n```\n\n## Example 2:\n\n```\nInput: nums = [5,7,7,8,8,10], target = 6\nOutput: [-1,-1]\n```\n\n## Example 3:\n\n```\nInput: nums = [], target = 0\nOutput: [-1,-1]\n```\n\n## Constraints:\n\n- `0 <= nums.length <= 10^5`\n- `-10^9 <= nums[i] <= 10^9`\n- `nums` is a non-decreasing array.\n- `-10^9 <= target <= 10^9`\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar solution = function(nums, target) {\n    \n};",
+      "typescript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar solution = function(nums: number[], target: number): number[] {\n    \n};",
+      "python": "def solution(nums, target):\n    ",
+      "python3": "def solution(nums, target):\n    ",
+      "ruby": "def solution(nums, target)\n    \nend",
+      "c": "#include <stdlib.h>\n\n// Return an array of size 2\nint* solution(int* nums, int numsSize, int target, int* returnSize) {\n    *returnSize = 2;\n    \n}",
+      "cpp": "#include <vector>\nusing namespace std;\n\nvector<int> solution(vector<int>& nums, int target) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution([5,7,7,8,8,10], 8)).toEqual([3,4]);",
+      "expect(solution([5,7,7,8,8,10], 6)).toEqual([-1,-1]);",
+      "expect(solution([], 0)).toEqual([-1,-1]);",
+      "expect(solution([1], 1)).toEqual([0,0]);"
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Climbing Stairs",
+    "slug": "climbing-stairs",
+    "supportedLanguages": ["javascript", "typescript", "python", "python3", "ruby", "c", "cpp"],
+    "description": "# Climbing Stairs\n\nYou are climbing a staircase. It takes `n` steps to reach the top.\n\nEach time you can either climb `1` or `2` steps. In how many distinct ways can you climb to the top?\n\n## Example 1:\n\n```\nInput: n = 2\nOutput: 2\nExplanation: There are two ways to climb to the top.\n1. 1 step + 1 step\n2. 2 steps\n```\n\n## Example 2:\n\n```\nInput: n = 3\nOutput: 3\nExplanation: There are three ways to climb to the top.\n1. 1 step + 1 step + 1 step\n2. 1 step + 2 steps\n3. 2 steps + 1 step\n```\n\n## Constraints:\n\n- `1 <= n <= 45`\n",
+    "starterCode": {
+      "javascript": "/**\n * @param {number} n\n * @return {number}\n */\nvar solution = function(n) {\n    \n};",
+      "typescript": "/**\n * @param {number} n\n * @return {number}\n */\nvar solution = function(n: number): number {\n    \n};",
+      "python": "def solution(n):\n    ",
+      "python3": "def solution(n):\n    ",
+      "ruby": "def solution(n)\n    \nend",
+      "c": "int solution(int n) {\n    \n}",
+      "cpp": "int solution(int n) {\n    \n}"
+    },
+    "testCases": [
+      "expect(solution(2)).toBe(2);",
+      "expect(solution(3)).toBe(3);",
+      "expect(solution(4)).toBe(5);",
+      "expect(solution(1)).toBe(1);"
+    ]
+  }
+]

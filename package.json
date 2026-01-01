@@ -1,0 +1,30 @@
+{
+  "name": "leetcode-clone",
+  "version": "1.0.0",
+  "description": "A LeetCode clone with safe code execution",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server.js",
+    "dev": "bun --watch src/server.js",
+    "test": "bun run example.js",
+    "build": "bun run build:frontend",
+    "build:frontend": "bun build public/src/main.js --outdir public/dist --target browser --minify"
+  },
+  "keywords": [
+    "leetcode",
+    "code-execution",
+    "sandbox"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@runno/sandbox": "^0.10.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "monaco-editor": "^0.55.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  }
+}
